@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T18:44:41.505Z",
+ "generado": "2026-12-28T19:55:07.403Z",
  "parametros": {
   "valorModulo": 2784.456902,
   "valorModuloVigencia": "2026-03",
@@ -5870,10 +5870,9 @@
     "fin": "2027-12-09",
     "foto": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsena/541.gif",
     "personal": {
-     "total": 12,
+     "total": 10,
      "categorias": {
-      "2": 1,
-      "3": 2,
+      "3": 1,
       "4": 1,
       "6": 2,
       "7": 4,
@@ -6077,9 +6076,9 @@
     "fin": "2031-12-09",
     "foto": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsena/285.gif",
     "personal": {
-     "total": 17,
+     "total": 18,
      "categorias": {
-      "1": 9,
+      "1": 10,
       "2": 3,
       "3": 2,
       "5": 1,
@@ -6484,9 +6483,9 @@
     "fin": "2027-12-09",
     "foto": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsena/468.gif",
     "personal": {
-     "total": 17,
+     "total": 18,
      "categorias": {
-      "1": 6,
+      "1": 7,
       "2": 2,
       "3": 2,
       "6": 2,
@@ -6532,10 +6531,10 @@
     "fin": "2031-12-09",
     "foto": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsena/590.gif",
     "personal": {
-     "total": 10,
+     "total": 9,
      "categorias": {
       "1": 3,
-      "2": 3,
+      "2": 2,
       "3": 1,
       "5": 1,
       "6": 2
@@ -6930,10 +6929,10 @@
     "fin": "2027-12-09",
     "foto": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsena/530.gif",
     "personal": {
-     "total": 20,
+     "total": 21,
      "categorias": {
       "1": 5,
-      "2": 2,
+      "2": 3,
       "3": 2,
       "4": 2,
       "7": 1,
@@ -7050,9 +7049,9 @@
     "fin": "2031-12-09",
     "foto": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsena/574.gif",
     "personal": {
-     "total": 13,
+     "total": 12,
      "categorias": {
-      "1": 11,
+      "1": 10,
       "2": 1,
       "4": 1
      }
@@ -7194,9 +7193,9 @@
     "fin": "2027-12-09",
     "foto": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsena/576.gif",
     "personal": {
-     "total": 9,
+     "total": 8,
      "categorias": {
-      "1": 6,
+      "1": 5,
       "2": 2,
       "4": 1
      }
@@ -7525,10 +7524,10 @@
     "fin": "2031-12-09",
     "foto": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsena/510.gif",
     "personal": {
-     "total": 14,
+     "total": 15,
      "categorias": {
       "1": 4,
-      "2": 2,
+      "2": 3,
       "4": 4,
       "5": 3,
       "6": 1
@@ -8171,17 +8170,17 @@
     }
    }
   ],
-  "actualizado": "2026-12-21T18:44:41.505Z",
+  "actualizado": "2026-12-28T19:55:07.403Z",
   "url": "https://www.senado.gob.ar/micrositios/DatosAbiertos/ExportarListadoSenadores/json"
  },
  "presupuesto": {
   "ejercicio": 2026,
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-22",
   "url": "https://dgsiaf-repo.mecon.gob.ar/repository/pa/datasets/2026/credito-anual-2026.zip",
   "unidad": "millones de pesos",
   "totalNacional": {
-   "vigente": 168043841.78,
-   "devengado": 158121850.98
+   "vigente": 167821880.3,
+   "devengado": 159231336.51
   },
   "organismos": [
    {
@@ -8189,70 +8188,70 @@
     "nombre": "Honorable Cámara de Diputados de la Nación Argentina",
     "presupuestado": 219790.61,
     "vigente": 297871.52,
-    "devengado": 255978.76
+    "devengado": 282372.26
    },
    {
     "id": "312",
     "nombre": "Honorable Senado de la Nación Argentina",
     "presupuestado": 185313,
     "vigente": 268356.01,
-    "devengado": 234482.55
+    "devengado": 259952.48
    },
    {
     "id": "316",
     "nombre": "Dirección de Ayuda Social para el Personal del Congreso de la Nación (DAS)",
     "presupuestado": 63620,
     "vigente": 130032.25,
-    "devengado": 129044.77
+    "devengado": 130032.25
    },
    {
     "id": "1",
     "nombre": "Auditoría General de la Nación",
     "presupuestado": 84515.14,
     "vigente": 107325.75,
-    "devengado": 95785.84
+    "devengado": 95957.78
    },
    {
     "id": "314",
     "nombre": "Biblioteca del Congreso de la Nación",
     "presupuestado": 52295,
     "vigente": 65211.56,
-    "devengado": 58000.7
+    "devengado": 58016.86
    },
    {
     "id": "340",
     "nombre": "Procuración Penitenciaria de la Nación",
     "presupuestado": 19263,
     "vigente": 20863.01,
-    "devengado": 17506.32
+    "devengado": 19870.26
    },
    {
     "id": "315",
     "nombre": "Imprenta del Congreso de la Nación",
     "presupuestado": 14057.96,
     "vigente": 18741.06,
-    "devengado": 18093.23
+    "devengado": 18444.13
    },
    {
     "id": "319",
     "nombre": "Defensoría del Pueblo de la Nación",
     "presupuestado": 14916.9,
     "vigente": 17076.9,
-    "devengado": 14922.59
+    "devengado": 14973.08
    },
    {
     "id": "385",
     "nombre": "Defensoría de los Derechos de las Niñas, Niños y Adolescentes",
     "presupuestado": 9194,
     "vigente": 11507.41,
-    "devengado": 10873.29
+    "devengado": 10913.25
    },
    {
     "id": "387",
     "nombre": "Comité Nacional para la Prevención de la Tortura (CNPT)",
     "presupuestado": 5465,
     "vigente": 8402.75,
-    "devengado": 7553.25
+    "devengado": 7595.95
    },
    {
     "id": "346",
@@ -8265,30 +8264,30 @@
     "id": "369",
     "nombre": "Oficina de Presupuesto del Congreso",
     "presupuestado": 1352,
-    "vigente": 1742.45,
+    "vigente": 1802.45,
     "devengado": 1536.2
    }
   ],
   "incisos": [
    {
     "nombre": "Gastos en personal",
-    "vigente": 774806.84,
-    "devengado": 693414.81
+    "vigente": 774860.34,
+    "devengado": 744729.69
    },
    {
     "nombre": "Servicios no personales",
-    "vigente": 139423.37,
-    "devengado": 124056.79
+    "vigente": 139429.87,
+    "devengado": 128344.67
    },
    {
     "nombre": "Bienes de consumo",
     "vigente": 26933.81,
-    "devengado": 24515.14
+    "devengado": 24757.8
    },
    {
     "nombre": "Bienes de uso",
     "vigente": 8846.1,
-    "devengado": 2948.56
+    "devengado": 2990.19
    },
    {
     "nombre": "Transferencias",
@@ -8298,9 +8297,9 @@
   ]
  },
  "avisos": [
-  "Dieta de diputados: se usó la copia local (HTTP 403 https://datos.hcdn.gob.ar/api/3/action/package_show?id=dietas-y-gastos-de-representacion-legisladores-as)",
+  "Personal de Diputados: se usó la copia local (HTTP 403 https://datos.hcdn.gob.ar/api/3/action/package_show?id=nomina-de-personal)",
   "Escala salarial: se usó la copia local (HTTP 403 https://datos.hcdn.gob.ar/api/3/action/package_show?id=escala-salarial)",
   "Diputados: se usó la copia local (HTTP 403 https://datos.hcdn.gob.ar/api/3/action/package_show?id=legisladores)",
-  "Personal de Diputados: se usó la copia local (HTTP 403 https://datos.hcdn.gob.ar/api/3/action/package_show?id=nomina-de-personal)"
+  "Dieta de diputados: se usó la copia local (HTTP 403 https://datos.hcdn.gob.ar/api/3/action/package_show?id=dietas-y-gastos-de-representacion-legisladores-as)"
  ]
 }
